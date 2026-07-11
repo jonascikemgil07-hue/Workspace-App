@@ -1,0 +1,42 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local tooling and assistant state
+.agents/
+.claude/
+.codex/
+.codex-remote-attachments/
+.kotlin/
+artifacts/
+outputs/
+work/
+handoff.md
+opencode
+
+# Android and OS files
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Local databases and device dumps
+*.db
+*.db-shm
+*.db-wal
+*.xml.tmp

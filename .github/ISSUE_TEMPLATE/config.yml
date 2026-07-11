@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitsproblem melden
+    url: https://github.com/jonascikemgil07-hue/workspace-android/security/policy
+    about: Bitte Sicherheitsprobleme vertraulich und nicht als öffentliches Issue melden.
